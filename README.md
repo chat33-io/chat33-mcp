@@ -3,6 +3,8 @@
 </p>
 
 # Chat33 MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chat33-io-chat33-mcp-45c2e79f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chat33-io-chat33-mcp-45c2e79f)
+
 
 Social media MCP server for AI agents. Connect Claude, ChatGPT, Cursor, VS Code or
 any MCP client to [Chat33](https://chat33.io) and let your agent publish and
